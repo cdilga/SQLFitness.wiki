@@ -1,5 +1,5 @@
 In the interest of performance, a structured caching approach will be taken. At the file level, we have a cache folder:
-
+```
 cache
 |
 |---- files
@@ -8,7 +8,7 @@ cache
 |
 |-----binary
       |-----conceptnet.nmp
-
+```
 So we have binary files representing data structures and we have a list of files representing each question. This mightn't scale well to thousands of questions, but should be fine in the meantime where n=5 - n= 20 questions will be tested.
 Additionally, any extra data structures can be cached inside of the binary files. 
 
